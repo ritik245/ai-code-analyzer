@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 AI Code Analyzer
 
-## Getting Started
+An AI-powered web application that analyzes code snippets and provides simple, beginner-friendly explanations using modern LLM APIs.
 
-First, run the development server:
+---
+
+## 🚀 Features
+
+* 🔍 Analyze code snippets instantly
+* 🧠 AI-generated explanations in simple language
+* ⚡ Fast and responsive UI
+* 🌐 Full-stack Next.js application
+* 🔐 Secure API handling using environment variables
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** Next.js, React, Tailwind CSS
+* **Backend:** Next.js API Routes
+* **AI API:** OpenRouter (LLM integration)
+* **Language:** TypeScript
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ai-code-analyzer.git
+cd ai-code-analyzer
+```
+
+---
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3. Add environment variables
+
+Create a `.env.local` file in the root:
+
+```env
+OPENROUTER_API_KEY=your_api_key_here
+```
+
+---
+
+### 4. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open 👉 http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔐 Environment Variables
 
-## Learn More
+| Variable           | Description            |
+| ------------------ | ---------------------- |
+| OPENROUTER_API_KEY | API key for OpenRouter |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📂 Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+ ├── app/
+ │   ├── api/
+ │   │   └── analyze/route.ts   # Backend API
+ │   ├── page.tsx               # Frontend UI
+```
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ⚠️ Notes
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Do NOT commit `.env.local` (contains API key)
+* Use `.env.example` for sharing environment structure
+* Free API models may have rate limits
+
+---
+
+## 🚀 Future Improvements
+
+* 📁 File upload support
+* 🌙 Dark mode toggle
+* 📊 Code complexity analysis
+* 🔗 GitHub repo analyzer
+* 🎨 Improved UI/UX
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork this repo and submit pull requests!
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+## ⭐ Acknowledgements
+
+* OpenRouter API
+* Next.js
+* React
+
+---
+
+## 💡 Author
+
+Made with ❤️ by Ritik Raj
